@@ -1,0 +1,841 @@
+========== DEVICE IDENTITY ==========
+Sat Nov 28 01:45:31 AST 2026
+Linux TUF-BE3600-87D8 4.19.294 #1 SMP PREEMPT Wed Oct 14 19:46:33 CST 2026 armv7l
+Linux version 4.19.294 (root@asus) (gcc version 10.3.0 (Buildroot 2021.02.4)) #1 SMP PREEMPT Wed Oct 14 19:46:33 CST 2026
+processor	: 0
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 160.00
+Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 1
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 160.00
+Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 2
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 160.00
+Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 3
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 160.00
+Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+Hardware	: Generic DT based system
+Revision	: 0000
+Serial		: 0000000000000000
+Broadcom BCM96764brcm,bcm96764========== NVRAM IDENTITY ==========
+productid=TUF-BE3600_V2
+odmpid=TUF-BE3600
+boardid=
+firmver=3.0.0.6
+buildno=102
+extendno=39536-g25e5a66_1367-gf3395_BB0C
+build_name=TUF-BE3600_V2
+buildinfo=Wed Oct 14 11:42:22 UTC 2026 root@25e5a66
+rc_support=mssid 2.4G 5G update usbX1 switchctrl manual_stb 11AX pwrctrl nandflash movistarTriple wifi2017 app ofdma wpa3 reboot_schedule ipv6 ipv6pt PARENTAL2 dnsfilter dnspriv dualwan pptpd openvpnd utf8_ssid printer modem media appnet timemachine hdspindown diskutility dnssec usb_bk frs_feedback dblog email bwdpi hns wrs_wbl dns_dpi traffic_analyzer bandwidth_monitor ookla HTTPS letsencrypt ssh vpnc vpn_fusion vpn_fusion_if repeater psta wl6 user_low_rssi tuf tcode usericon cfg_wps_btn stainfo cloudcheck realip defpsk alexa ipsec_srv mumimo netool cfg_sync no_finiwl fupgrade afwupg betaupg amas bcmwifi bcmhnd mbo conndiag eula proxysta iperf3 wifi7 mlo account_binding gameMode owe_trans wireguard nordvpn ftp_ssl acl96 dhdlog dis11b mtlancfg smart_connect_v2 wpa3-e wifi7 defpass secure_default auto_wanport
+bl_version=1.0.0.4
+========== MEMORY ==========
+MemTotal:        1026736 kB
+MemFree:          677556 kB
+MemAvailable:     702716 kB
+Buffers:           21600 kB
+Cached:            68476 kB
+SwapCached:            0 kB
+Active:           137736 kB
+Inactive:          42636 kB
+Active(anon):      93840 kB
+Inactive(anon):      712 kB
+Active(file):      43896 kB
+Inactive(file):    41924 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+HighTotal:        262144 kB
+HighFree:          66984 kB
+LowTotal:         764592 kB
+LowFree:          610572 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:         90160 kB
+Mapped:            23720 kB
+Shmem:              4256 kB
+Slab:              60884 kB
+SReclaimable:       5160 kB
+SUnreclaim:        55724 kB
+KernelStack:        3312 kB
+PageTables:         2464 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1026736 kB
+Committed_AS:     204200 kB
+VmallocTotal:     245760 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+Percpu:              656 kB
+CmaTotal:              0 kB
+CmaFree:               0 kB
+========== STORAGE AND FLASH ==========
+dev:    size   erasesize  name
+mtd0: 10000000 00020000 "spi1.0"
+mtd1: 00200000 00020000 "loader"
+mtd2: 0fc00000 00020000 "image"
+mtd3: 00080000 00020000 "crashlog"
+mtd4: 00000500 0001f000 "metadata1"
+mtd5: 00000500 0001f000 "metadata2"
+mtd6: 008fb5c8 0001f000 "bootfs1"
+mtd7: 02edd000 0001f000 "rootfs1"
+mtd8: 008df598 0001f000 "bootfs2"
+mtd9: 02e80000 0001f000 "rootfs2"
+mtd10: 0141a000 0001f000 "data"
+mtd11: 0081d000 0001f000 "defaults"
+mtd12: 03203000 0001f000 "jffs2"
+major minor  #blocks  name
+
+   1        0       8192 ram0
+ 254        0      47988 ubiblock0_4
+coherent_pool=4M cpuidle_sysfs_switch pci=pcie_bus_safe isolcpus=3 console=ttyAMA0,115200 earlycon rootwait rng_core.default_quality=1024 mtdparts=spi1.0:2097152(loader),264241152@2097152(image),524288@266338304(crashlog) root=/dev/ubiblock0_4 ubi.mtd=image ubi.block=0,4 rootfstype=squashfs
+/dev/root / squashfs ro,relatime 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=512344k,nr_inodes=128086,mode=755 0 0
+ubi:data /data ubifs rw,relatime,assert=read-only,ubi=0,vol=10 0 0
+proc /proc proc rw,relatime 0 0
+tmpfs /var tmpfs rw,relatime 0 0
+tmpfs /tmp/mnt tmpfs rw,relatime,size=128k,mode=755 0 0
+sysfs /sys sysfs rw,relatime 0 0
+debugfs /sys/kernel/debug debugfs rw,relatime 0 0
+devpts /dev/pts devpts rw,relatime,mode=600,ptmxmode=000 0 0
+ubi:defaults /tmp/mnt/defaults ubifs rw,relatime,assert=read-only,ubi=0,vol=11 0 0
+ubi:jffs2 /jffs ubifs rw,relatime,assert=read-only,ubi=0,vol=13 0 0
+tmpfs /tmp/mnt tmpfs rw,relatime,size=128k,mode=755 0 0
+ubi:defaults /tmp/mnt/defaults ubifs rw,relatime,assert=read-only,ubi=0,vol=11 0 0
+tmpfs /tmp tmpfs rw,relatime 0 0
+devpts /dev/pts devpts rw,relatime,mode=600,ptmxmode=000 0 0
+none /dev/mqueue mqueue rw,relatime 0 0
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd0 -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd0ro -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd1 -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0/mtd1
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd10 -> ../../devices/virtual/mtd/mtd10
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd10ro -> ../../devices/virtual/mtd/mtd10ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd11 -> ../../devices/virtual/mtd/mtd11
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd11ro -> ../../devices/virtual/mtd/mtd11ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd12 -> ../../devices/virtual/mtd/mtd12
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd12ro -> ../../devices/virtual/mtd/mtd12ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd1ro -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0/mtd1ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd2 -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0/mtd2
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd2ro -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0/mtd2ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd3 -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0/mtd3
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd3ro -> ../../devices/platform/periph/ff801000.spi/spi_master/spi1/spi1.0/mtd/mtd0/mtd3ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd4 -> ../../devices/virtual/mtd/mtd4
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd4ro -> ../../devices/virtual/mtd/mtd4ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd5 -> ../../devices/virtual/mtd/mtd5
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd5ro -> ../../devices/virtual/mtd/mtd5ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd6 -> ../../devices/virtual/mtd/mtd6
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd6ro -> ../../devices/virtual/mtd/mtd6ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd7 -> ../../devices/virtual/mtd/mtd7
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd7ro -> ../../devices/virtual/mtd/mtd7ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd8 -> ../../devices/virtual/mtd/mtd8
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd8ro -> ../../devices/virtual/mtd/mtd8ro
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd9 -> ../../devices/virtual/mtd/mtd9
+lrwxrwxrwx    1 admin    root             0 Jan  1  1970 mtd9ro -> ../../devices/virtual/mtd/mtd9ro
+========== UBI ==========
+UBI version:                    1
+Count of UBI devices:           1
+UBI control device major/minor: 10:59
+Present UBI devices:            ubi0
+
+ubi0
+Volumes count:                           9
+Logical eraseblock size:                 126976 bytes, 124.0 KiB
+Total amount of logical eraseblocks:     2013 (255602688 bytes, 243.7 MiB)
+Amount of available logical eraseblocks: 388 (49266688 bytes, 46.9 MiB)
+Maximum count of volumes                 128
+Count of bad physical eraseblocks:       3
+Count of reserved physical eraseblocks:  37
+Current maximum erase counter value:     8
+Minimum input/output unit size:          2048 bytes
+Character device major/minor:            246:0
+Present volumes:                         1, 2, 3, 4, 5, 6, 10, 11, 13
+
+Volume ID:   1 (on ubi0)
+Type:        static
+Alignment:   1
+Size:        1 LEBs (126976 bytes, 124.0 KiB)
+Data bytes:  1280 bytes (1.2 KiB)
+State:       OK
+Name:        metadata1
+Character device major/minor: 246:2
+-----------------------------------
+Volume ID:   2 (on ubi0)
+Type:        static
+Alignment:   1
+Size:        1 LEBs (126976 bytes, 124.0 KiB)
+Data bytes:  1280 bytes (1.2 KiB)
+State:       OK
+Name:        metadata2
+Character device major/minor: 246:3
+-----------------------------------
+Volume ID:   3 (on ubi0)
+Type:        static
+Alignment:   1
+Size:        83 LEBs (10539008 bytes, 10.0 MiB)
+Data bytes:  9418184 bytes (8.9 MiB)
+State:       OK
+Name:        bootfs1
+Character device major/minor: 246:4
+-----------------------------------
+Volume ID:   4 (on ubi0)
+Type:        dynamic
+Alignment:   1
+Size:        387 LEBs (49139712 bytes, 46.8 MiB)
+State:       OK
+Name:        rootfs1
+Character device major/minor: 246:5
+-----------------------------------
+Volume ID:   5 (on ubi0)
+Type:        static
+Alignment:   1
+Size:        82 LEBs (10412032 bytes, 9.9 MiB)
+Data bytes:  9303448 bytes (8.8 MiB)
+State:       OK
+Name:        bootfs2
+Character device major/minor: 246:6
+-----------------------------------
+Volume ID:   6 (on ubi0)
+Type:        dynamic
+Alignment:   1
+Size:        384 LEBs (48758784 bytes, 46.5 MiB)
+State:       OK
+Name:        rootfs2
+Character device major/minor: 246:7
+-----------------------------------
+-----------------------------------
+-----------------------------------
+-----------------------------------
+Volume ID:   10 (on ubi0)
+Type:        dynamic
+Alignment:   1
+Size:        166 LEBs (21078016 bytes, 20.1 MiB)
+State:       OK
+Name:        data
+Character device major/minor: 246:11
+-----------------------------------
+Volume ID:   11 (on ubi0)
+Type:        dynamic
+Alignment:   1
+Size:        67 LEBs (8507392 bytes, 8.1 MiB)
+State:       OK
+Name:        defaults
+Character device major/minor: 246:12
+-----------------------------------
+-----------------------------------
+Volume ID:   13 (on ubi0)
+Type:        dynamic
+Alignment:   1
+Size:        413 LEBs (52441088 bytes, 50.0 MiB)
+State:       OK
+Name:        jffs2
+Character device major/minor: 246:14
+--- /sys/class/ubi/ubi0 ---
+total_eraseblocks=2013
+avail_eraseblocks=388
+bad_peb_count=3
+--- /sys/class/ubi/ubi0_1 ---
+name=metadata1
+type=static
+reserved_ebs=1
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_10 ---
+name=data
+type=dynamic
+reserved_ebs=166
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_11 ---
+name=defaults
+type=dynamic
+reserved_ebs=67
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_13 ---
+name=jffs2
+type=dynamic
+reserved_ebs=413
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_2 ---
+name=metadata2
+type=static
+reserved_ebs=1
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_3 ---
+name=bootfs1
+type=static
+reserved_ebs=83
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_4 ---
+name=rootfs1
+type=dynamic
+reserved_ebs=387
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_5 ---
+name=bootfs2
+type=static
+reserved_ebs=82
+usable_eb_size=126976
+--- /sys/class/ubi/ubi0_6 ---
+name=rootfs2
+type=dynamic
+reserved_ebs=384
+usable_eb_size=126976
+========== BOOT AND IMAGE METADATA ==========
+--- /proc/device-tree/chosen/bootargs ---
+--- /proc/device-tree/chosen/name ---
+--- /proc/device-tree/chosen/stdout-path ---
+--- /sys/firmware/devicetree/base/chosen/bootargs ---
+--- /sys/firmware/devicetree/base/chosen/name ---
+--- /sys/firmware/devicetree/base/chosen/stdout-path ---
+========== BOOTLOADER ENVIRONMENT ==========
+bootstate=
+fb_bootstate_flag=1795819122
+bootpartition=
+boot_part=
+active_image=
+image_sequence=
+========== NETWORK AND SERVICES ==========
+1: lo: <LOOPBACK,MULTICAST,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback [REDACTED] brd [REDACTED]
+    inet [REDACTED]/8 brd [REDACTED] scope host lo
+       valid_lft forever preferred_lft forever
+    inet [REDACTED]/8 brd [REDACTED] scope host secondary lo:0
+       valid_lft forever preferred_lft forever
+2: blogtcp_local: <> mtu 4014 qdisc noop state DOWN group default qlen 1000
+    link/[519] 
+3: dummy0: <BROADCAST,NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+4: ifb0: <BROADCAST,NOARP> mtu 1500 qdisc noop state DOWN group default qlen 32
+    link/ether [REDACTED] brd [REDACTED]
+5: ifb1: <BROADCAST,NOARP> mtu 1500 qdisc noop state DOWN group default qlen 32
+    link/ether [REDACTED] brd [REDACTED]
+6: imq0: <NOARP> mtu 16000 qdisc noop state DOWN group default qlen 11000
+    link/void 
+7: imq1: <NOARP> mtu 16000 qdisc noop state DOWN group default qlen 11000
+    link/void 
+8: imq2: <NOARP> mtu 16000 qdisc noop state DOWN group default qlen 11000
+    link/void 
+9: gre0@NONE: <NOARP> mtu 1476 qdisc noop state DOWN group default qlen 1000
+    link/gre [REDACTED] brd [REDACTED]
+10: gretap0@NONE: <BROADCAST,MULTICAST> mtu 1462 qdisc noop state DOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+11: erspan0@NONE: <BROADCAST,MULTICAST> mtu 1450 qdisc noop state DOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+12: ip_vti0@NONE: <NOARP> mtu 1480 qdisc noop state DOWN group default qlen 1000
+    link/ipip [REDACTED] brd [REDACTED]
+13: ip6_vti0@NONE: <NOARP> mtu 1364 qdisc noop state DOWN group default qlen 1000
+    link/tunnel6 :: brd ::
+14: sit0@NONE: <NOARP> mtu 1480 qdisc noop state DOWN group default qlen 1000
+    link/sit [REDACTED] brd [REDACTED]
+15: ip6tnl0@NONE: <NOARP> mtu 1452 qdisc noop state DOWN group default qlen 1000
+    link/tunnel6 :: brd ::
+16: ip6gre0@NONE: <NOARP> mtu 1448 qdisc noop state DOWN group default qlen 1000
+    link/gre6 :: brd ::
+17: archer: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 4014 qdisc noqueue state UP group default 
+    link/ether [REDACTED] brd [REDACTED]
+18: bcmsw: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+19: eth1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast master br0 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+20: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 4014 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+21: spu_us_dummy: <NOARP,UP,LOWER_UP> mtu 4014 qdisc pfifo_fast state UNKNOWN group default qlen 100
+    link/none [REDACTED] brd [REDACTED]
+22: spu_ds_dummy: <NOARP,UP,LOWER_UP> mtu 4014 qdisc pfifo_fast state UNKNOWN group default qlen 100
+    link/none [REDACTED] brd [REDACTED]
+23: wl1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast master br0 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+24: wl0: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast master br0 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+25: br0: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+    inet [REDACTED]/24 brd [REDACTED] scope global br0
+       valid_lft forever preferred_lft forever
+26: wl0.1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast master br0 state UNKNOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+27: wl0.4: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast master br0 state UNKNOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+28: wl1.1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast master br0 state UNKNOWN group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+29: eth0.v0: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 4014 qdisc noqueue master br101 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+30: br101: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+    inet [REDACTED]/16 brd [REDACTED] scope global br101
+       valid_lft forever preferred_lft forever
+31: eth0.v1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 4014 qdisc noqueue master br102 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+32: vlan2@eth1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc noqueue master br102 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+33: br102: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+34: eth0.v2: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 4014 qdisc noqueue master br103 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+35: vlan3@eth1: <BROADCAST,MULTICAST,ALLMULTI,UP,LOWER_UP> mtu 1500 qdisc noqueue master br103 state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+36: br103: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether [REDACTED] brd [REDACTED]
+37: ppp0: <POINTOPOINT,MULTICAST,UP,LOWER_UP> mtu 1492 qdisc pfifo_fast state UNKNOWN group default qlen 3
+    link/ppp 
+    inet [REDACTED] peer [REDACTED]/32 brd [REDACTED] scope global ppp0
+       valid_lft forever preferred_lft forever
+default via [REDACTED] dev ppp0 
+[REDACTED] via [REDACTED] dev ppp0 metric 1 
+[REDACTED] via [REDACTED] dev ppp0 metric 1 
+[REDACTED] dev ppp0 proto kernel scope link 
+[REDACTED]/8 dev lo scope link 
+[REDACTED]/16 dev br101 proto kernel scope link src [REDACTED] 
+[REDACTED]/24 dev br0 proto kernel scope link src [REDACTED] 
+  PID USER       VSZ STAT COMMAND
+    1 admin    15204 S    /sbin/init
+    2 admin        0 SW   [kthreadd]
+    3 admin        0 IW<  [rcu_gp]
+    4 admin        0 IW<  [rcu_par_gp]
+    6 admin        0 IW<  [kworker/0:0H-kb]
+    8 admin        0 IW<  [mm_percpu_wq]
+    9 admin        0 SW   [ksoftirqd/0]
+   10 admin        0 IW   [rcu_preempt]
+   11 admin        0 IW   [rcu_sched]
+   12 admin        0 IW   [rcu_bh]
+   13 admin        0 SW   [migration/0]
+   15 admin        0 SW   [cpuhp/0]
+   16 admin        0 SW   [cpuhp/1]
+   17 admin        0 SW   [migration/1]
+   18 admin        0 SW   [ksoftirqd/1]
+   20 admin        0 IW<  [kworker/1:0H-kb]
+   21 admin        0 SW   [cpuhp/2]
+   22 admin        0 SW   [migration/2]
+   23 admin        0 SW   [ksoftirqd/2]
+   24 admin        0 IW   [kworker/2:0-eve]
+   25 admin        0 IW<  [kworker/2:0H-kb]
+   26 admin        0 SW   [cpuhp/3]
+   27 admin        0 SW   [migration/3]
+   28 admin        0 SW   [ksoftirqd/3]
+   29 admin        0 IW   [kworker/3:0-mm_]
+   30 admin        0 IW<  [kworker/3:0H]
+   31 admin        0 SW   [kdevtmpfs]
+   32 admin        0 SW   [rcu_tasks_kthre]
+   33 admin        0 SW   [oom_reaper]
+   34 admin        0 IW<  [writeback]
+   35 admin        0 IW<  [crypto]
+   36 admin        0 IW<  [kblockd]
+   37 admin        0 SW   [skb_free_task]
+   38 admin        0 SW   [bcm_tcp_task]
+   39 admin        0 SW   [watchdogd]
+   40 admin        0 IW<  [mptcp_wq]
+   41 admin        0 IW<  [rpciod]
+   42 admin        0 IW<  [kworker/u9:0]
+   43 admin        0 IW<  [xprtiod]
+   54 admin        0 SW   [kswapd0]
+   55 admin        0 IW<  [nfsiod]
+   88 admin        0 SW   [hwrng]
+   90 admin        0 SW   [spi1]
+   91 admin        0 SW   [irq/55-mmc0]
+   93 admin        0 IW<  [ipv6_addrconf]
+   94 admin        0 SW   [ubi_bgt0d]
+   95 admin        0 IW<  [kworker/0:1H-kb]
+   96 admin        0 IW   [kworker/0:3-ubi]
+   97 admin        0 IW   [kworker/0:4-mm_]
+   98 admin        0 IW<  [kworker/1:1H-kb]
+   99 admin        0 IW   [kworker/1:1-ubi]
+  101 admin        0 IW   [kworker/1:3-eve]
+  102 admin        0 IW   [kworker/2:1-mm_]
+  108 admin        0 IW<  [kworker/2:1H-kb]
+  110 admin        0 SW   [ubifs_bgt0_10]
+  220 admin        0 SW   [ubifs_bgt0_11]
+  251 admin        0 SW   [ubifs_bgt0_13]
+  405 admin        0 SW   [bpm_monitor]
+  411 admin        0 IW   [kworker/u8:2-ev]
+  427 admin        0 SW   [fc_evt]
+  428 admin        0 SW   [fc_timer]
+  429 admin        0 SW   [bcmFlwStatsTask]
+  446 admin        0 SW   [bcm_archer_us]
+  447 admin        0 SW   [bcm_archer_wlan]
+  459 admin        0 IW   [kworker/2:2-mm_]
+  464 admin        0 SW   [bcmsw_rx]
+  465 admin        0 SW   [bcmsw_recycle]
+  466 admin        0 SW   [enet-kthrd]
+  468 admin        0 IW   [kworker/u8:3-ev]
+  706 admin     1784 S    {wdtctl} wdtd
+  708 admin     1756 S    hotplug2 --persistent --no
+  758 admin     2204 S    /usr/sbin/envrams
+  971 admin        0 IW<  [cfg80211]
+  989 admin        0 SW   [wl1-kthrd]
+  990 admin        0 SW   [wl1-scheduler]
+  991 admin        0 SW   [bcm_awl_xfer_1]
+ 1003 admin        0 SW   [wl0-kthrd]
+ 1004 admin        0 SW   [wl0-scheduler]
+ 1005 admin        0 SW   [bcm_awl_xfer_0]
+ 2128 admin     2904 S    /sbin/syslogd -m 0 -S -O /
+ 2130 admin     2904 S    /sbin/klogd -c 5
+ 2387 admin    13620 S    /sbin/wanduck
+ 3175 admin     2028 S    /usr/sbin/jitterentropy-rn
+ 3177 admin    11480 S    asd
+ 3182 admin    11364 S    nt_monitor
+ 3183 admin     6892 S    protect_srv
+ 3184 admin    15672 S    /sbin/netool
+ 3212 admin    13752 S    nt_center
+ 3215 admin     3276 S    /bin/eapd
+ 3247 admin    10084 S    /usr/sbin/acsd2
+ 3269 admin     7704 S    hostapd /tmp/wl0_hapd.conf
+ 3293 admin     7604 S    hostapd /tmp/wl1_hapd.conf
+ 3316 admin    10652 S    wps_pbcd
+ 3320 admin    13620 S    wpsaide
+ 3321 admin     6912 S    /usr/sbin/wlc_nt
+ 3322 admin     4732 S    /usr/sbin/wlc_monitor
+ 3324 admin    14380 S    /usr/sbin/dnsqd
+ 3325 admin     7884 S    /usr/sbin/awsiot
+ 3339 admin     5412 S    /usr/sbin/wlceventd
+ 3341 admin     6040 S    /usr/sbin/bsd
+ 3343 admin     3276 S    /bin/ceventd
+ 3346 admin     3240 S    /usr/sbin/debug_monitor /d
+ 3362 admin     2904 S    crond
+ 3369 admin     3132 S    avahi-daemon: running [TUF
+ 3381 admin    10876 S    httpds -s -i br0 -p 8443
+ 3382 admin    10748 S    httpd -i br0
+ 3383 admin     6708 S    /usr/sbin/infosvr br0
+ 3385 admin     3800 S    sysstate
+ 3386 admin    17496 S    ahs
+ 3387 admin    13620 S    watchdog
+ 3389 admin    13620 S    amas_lanctrl
+ 3391 admin     4648 S    rstats
+ 3410 admin     3852 S    lld2d br0
+ 3414 admin    14184 S    networkmap --bootwait
+ 3420 admin    12160 S    mastiff
+ 3421 admin    13620 S    dns_dpi_check
+ 3423 admin    13620 S    pctime
+ 3424 admin    18748 S    roamast
+ 3428 admin    19976 S    conn_diag
+ 3434 admin    13620 S    amas_ssd_cd
+ 3435 admin    13620 S    erp_monitor
+ 3446 admin     3076 S    lldpd -L /usr/sbin/lldpcli
+ 3451 nobody    3076 S    lldpd -L /usr/sbin/lldpcli
+ 3452 admin        0 IW   [kworker/3:1-mm_]
+ 3463 admin    18748 S    amas_portstatus
+ 3468 admin    14568 S    cfg_server
+ 3493 admin    13620 S    sw_devled
+ 3494 admin    20868 S    amas_lib
+ 3495 admin    13620 S    nbr_monitor
+ 3496 admin    13776 S    sched_daemon
+ 3506 admin     3632 S    dropbear -p 22 -a
+ 3509 admin     4940 S    fsmd
+ 3543 admin    13620 S    rtkmonitor
+ 3724 admin     2904 S    /sbin/udhcpc -i br101 -p /
+ 3727 admin     5108 S    /usr/sbin/pppd file /tmp/p
+ 3827 admin        0 IW<  [uas]
+ 3881 admin     7344 S    usbmuxd
+ 3968 admin     2904 S    /sbin/zcip -p /var/run/zci
+ 4241 admin     2088 S    /bin/mcpd
+ 5443 admin    13620 S    ntp
+ 5451 admin     2120 S    miniupnpd -f /etc/upnp/con
+ 5490 admin    93264 S <  ufwd -w ppp0 -l br0 -q 0 -
+ 6053 nobody    2684 S    dnsmasq --log-async
+ 6054 admin     2684 S    dnsmasq --log-async
+ 6218 admin    13620 S    disk_monitor
+ 6269 admin     3760 S    dropbear -p 22 -a
+ 6283 admin     2904 S    -sh
+ 8560 admin        0 IW   [kworker/u8:0-ev]
+ 8797 admin     2904 R    ps
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       
+tcp        0      0 [REDACTED]:53            [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:53         [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:22              [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:55000         [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:8443          [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:8443       [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:5916          [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:5152            [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:18017           [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:43075           [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:7788            [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:80            [REDACTED]:*               LISTEN      
+tcp        0      0 [REDACTED]:80         [REDACTED]:*               LISTEN      
+tcp        0      0 :::22                   :::*                    LISTEN      
+--- SSH configuration ---
+rc_support=mssid 2.4G 5G update usbX1 switchctrl manual_stb 11AX pwrctrl nandflash movistarTriple wifi2017 app ofdma wpa3 reboot_schedule ipv6 ipv6pt PARENTAL2 dnsfilter dnspriv dualwan pptpd openvpnd utf8_ssid printer modem media appnet timemachine hdspindown diskutility dnssec usb_bk frs_feedback dblog email bwdpi hns wrs_wbl dns_dpi traffic_analyzer bandwidth_monitor ookla HTTPS letsencrypt ssh vpnc vpn_fusion vpn_fusion_if repeater psta wl6 user_low_rssi tuf tcode usericon cfg_wps_btn stainfo cloudcheck realip defpsk alexa ipsec_srv mumimo netool cfg_sync no_finiwl fupgrade afwupg betaupg amas bcmwifi bcmhnd mbo conndiag eula proxysta iperf3 wifi7 mlo account_binding gameMode owe_trans wireguard nordvpn ftp_ssl acl96 dhdlog dis11b mtlancfg smart_connect_v2 wpa3-e wifi7 defpass secure_default auto_wanport
+rstats_sshut=1
+sshd_enable=2
+sshd_pass=1
+sshd_port=22
+sshd_port_x=22
+sshd_authkeys=
+========== KERNEL LOG ==========
+Assigning idx[25] for br0
+br0: port 1(eth1) entered blocking state
+br0: port 1(eth1) entered disabled state
+device eth1 entered promiscuous mode
+wl0: wlc_ftm_hal_csi_buf_get:1755: hal 2aeb354c
+CSIMON:  CSIMON[1.1.1] Initialization
+CFG80211-ERROR) wl_allocate_wowl_config : 
+Wowl not supported (-23)
+CFG80211-ERROR) wl_cfg80211_add_virtual_iface : 
+Recvd application provided mac address:[REDACTED]
+Assigning idx[26] for wl0.1
+wl0_awl registered [wl0.1]
+CFG80211-ERROR) wl_cfg80211_add_virtual_iface : 
+Recvd application provided mac address:[REDACTED]
+Assigning idx[27] for wl0.4
+wl0_awl registered [wl0.4]
+CFG80211-ERROR) wl_notify_country_code_change : 
+Updating to new country DE
+wl0: wlc_ftm_hal_csi_buf_get:1755: hal 2aeb354c
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+wl1: wlc_ftm_hal_csi_buf_get:1755: hal b7c0aa39
+CSIMON:  CSIMON[1.1.1] Initialization
+CFG80211-ERROR) wl_allocate_wowl_config : 
+Wowl not supported (-23)
+eth1 (Int switch port: 5) (Logical Port: 5) (phyId: 6) Link Up at 2500 mbps full duplex AN: Off
+CFG80211-ERROR) wl_cfg80211_add_virtual_iface : 
+Recvd application provided mac address:[REDACTED]
+Assigning idx[28] for wl1.1
+wl1_awl registered [wl1.1]
+CFG80211-ERROR) wl_notify_country_code_change : 
+Updating to new country DE
+wl1: wlc_ftm_hal_csi_buf_get:1755: hal b7c0aa39
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+wl0: wlc_ftm_hal_csi_buf_get:1755: hal 2aeb354c
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+br0: port 2(wl0.1) entered blocking state
+br0: port 2(wl0.1) entered disabled state
+device wl0.1 entered promiscuous mode
+wl0: wlc_ftm_hal_csi_buf_get:1755: hal 2aeb354c
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+br0: port 3(wl0.4) entered blocking state
+br0: port 3(wl0.4) entered disabled state
+device wl0.4 entered promiscuous mode
+wl1: wlc_ftm_hal_csi_buf_get:1755: hal b7c0aa39
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+br0: port 4(wl1.1) entered blocking state
+br0: port 4(wl1.1) entered disabled state
+device wl1.1 entered promiscuous mode
+br0: port 4(wl1.1) entered blocking state
+br0: port 4(wl1.1) entered listening state
+br0: port 3(wl0.4) entered blocking state
+br0: port 3(wl0.4) entered listening state
+br0: port 2(wl0.1) entered blocking state
+br0: port 2(wl0.1) entered listening state
+br0: port 1(eth1) entered blocking state
+br0: port 1(eth1) entered listening state
+br0: port 5(wl0) entered blocking state
+br0: port 5(wl0) entered disabled state
+device wl0 entered promiscuous mode
+br0: port 5(wl0) entered blocking state
+br0: port 5(wl0) entered listening state
+br0: port 6(wl1) entered blocking state
+br0: port 6(wl1) entered disabled state
+device wl1 entered promiscuous mode
+br0: port 6(wl1) entered blocking state
+br0: port 6(wl1) entered listening state
+br0: port 1(eth1) entered learning state
+br0: port 2(wl0.1) entered learning state
+br0: port 3(wl0.4) entered learning state
+br0: port 4(wl1.1) entered learning state
+br0: port 6(wl1) entered learning state
+br0: port 5(wl0) entered learning state
+br0: port 4(wl1.1) entered forwarding state
+br0: topology change detected, propagating
+br0: port 3(wl0.4) entered forwarding state
+br0: topology change detected, propagating
+br0: port 2(wl0.1) entered forwarding state
+br0: topology change detected, propagating
+br0: port 1(eth1) entered forwarding state
+br0: topology change detected, propagating
+br0: port 5(wl0) entered forwarding state
+br0: topology change detected, propagating
+br0: port 6(wl1) entered forwarding state
+br0: topology change detected, propagating
+wl0: wlc_ftm_hal_csi_buf_get:1755: hal 2aeb354c
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+CFG80211-ERROR) wl_set_beacon_protection : 
+Enter 
+CFG80211-ERROR) wl_cfg80211_add_virtual_iface : 
+Recvd application provided mac address:[REDACTED]
+CFG80211-ERROR) wl_set_beacon_protection : 
+Enter 
+CFG80211-ERROR) wl_cfg80211_add_virtual_iface : 
+Recvd application provided mac address:[REDACTED]
+CFG80211-ERROR) wl_set_beacon_protection : 
+Enter 
+wl1: wlc_ftm_hal_csi_buf_get:1755: hal b7c0aa39
+CSIMON:  CSIMON[1.1.1] Initialization
+CSIMON: M2M usr already registered ...
+CFG80211-ERROR) wl_set_beacon_protection : 
+Enter 
+CFG80211-ERROR) wl_cfg80211_scan_abort : 
+scan abort  failed 
+CFG80211-ERROR) wl_cfg80211_add_virtual_iface : 
+Recvd application provided mac address:[REDACTED]
+CFG80211-ERROR) wl_set_beacon_protection : 
+Enter 
+CFG80211-ERROR) wl_cfg80211_scan_abort : 
+scan abort  failed 
+power up LAN ports
+BCM_MAX_PKT_LEN                  =4096
+BPM_BUF_SIZE                     =4736
+
+------------------ BPM Config : Dynamic ----------------
+bpm_max_buf_count                = 34007
+bpm_initial_buf_count            = 6801
+bpm_buf_avail_lower_th           = 512
+bpm_buf_expand_step_size         = 128
+bpm_buf_shrink_step_size         = 32
+bpm_buf_expn_pool_fast_shrink_th = 6801
+bpm_max_skb_count                = 34007
+bpm_initial_skb_count            = 6801
+bpm_skb_avail_lower_th           = 512
+bpm_skb_expand_step_size         = 128
+bpm_skb_shrink_step_size         = 32
+bpm_soak_timer_duration          = 10000
+
+
+----------------------- BPM Status --------------------------
+base pool tot_buf       = 6801
+cur                     = 3224
+exp pool tot_buf        = 0
+exp pool cur            = 0
+avail                   = 3609
+no_buf_err              = 0
+cum_alloc               = 11264
+cum_free                = 8084
+exp cum_alloc           = 0
+exp cum_free            = 0
+min_availability        = 3458
+max_inuse_watermark     = 3343
+max_watermark           = 6801
+buf_expansion_count     = 0
+buf_shrink_count        = 0
+buf_exp_fail_count      = 0
+buf_inthr_alloc_count   = 0
+skb_inthr_alloc_count   = 0
+max_dyn                 = 34007
+
+-------------------- BPM SKB Pool Status -----------------------
+skb_avail                       = 6780
+skb_total                       = 6801
+skb_bound                       = 34007
+min_skb_avail_cnt               = 5722
+max_skb_wm                      = 6801
+max_inuse_skb_wm                = 1079
+skb_alloc_cnt                   = 7808
+skb_mult_alloc_cnt              = 7808
+skb_bpm_alloc_cnt               = 0
+skb_free_cnt                    = 7787
+skb_fast_free_cnt               = 7774
+skb_fail_cnt                    = 0
+skb_grow_cnt                    = 0
+skb_hwbuf_attach_cnt            = 0
+skb_hwbuf_free_cnt              = 0
+
+-------------------------------------------------------------
+Assigning idx[29] for eth0.v0
+netdev path : eth0.v0 -> eth0
+Assigning idx[30] for br101
+br101: port 1(eth0.v0) entered blocking state
+br101: port 1(eth0.v0) entered disabled state
+device eth0.v0 entered promiscuous mode
+device eth0 entered promiscuous mode
+br101: port 1(eth0.v0) entered blocking state
+br101: port 1(eth0.v0) entered listening state
+device eth1 left promiscuous mode
+br0: port 1(eth1) entered disabled state
+Assigning idx[31] for eth0.v1
+netdev path : eth0.v1 -> eth0
+chking vlan_vid:2
+createVlan - vid = 2, laninfo:0x10004, prio = 7, mbrmsk = 0x10004, untagmsk = 0x4
+Assigning idx[32] for vlan2
+netdev path : vlan2 -> eth1
+Assigning idx[33] for br102
+br102: port 1(eth0.v1) entered blocking state
+br102: port 1(eth0.v1) entered disabled state
+device eth0.v1 entered promiscuous mode
+br102: port 1(eth0.v1) entered blocking state
+br102: port 1(eth0.v1) entered forwarding state
+br102: port 2(vlan2) entered blocking state
+br102: port 2(vlan2) entered disabled state
+device vlan2 entered promiscuous mode
+device eth1 entered promiscuous mode
+br102: port 2(vlan2) entered blocking state
+br102: port 2(vlan2) entered forwarding state
+Assigning idx[34] for eth0.v2
+netdev path : eth0.v2 -> eth0
+chking vlan_vid:3
+createVlan - vid = 3, laninfo:0x10002, prio = 7, mbrmsk = 0x10002, untagmsk = 0x2
+Assigning idx[35] for vlan3
+netdev path : vlan3 -> eth1
+Assigning idx[36] for br103
+br103: port 1(eth0.v2) entered blocking state
+br103: port 1(eth0.v2) entered disabled state
+device eth0.v2 entered promiscuous mode
+br103: port 1(eth0.v2) entered blocking state
+br103: port 1(eth0.v2) entered forwarding state
+br103: port 2(vlan3) entered blocking state
+br103: port 2(vlan3) entered disabled state
+device vlan3 entered promiscuous mode
+br103: port 2(vlan3) entered blocking state
+br103: port 2(vlan3) entered forwarding state
+chking vlan_vid:0
+createVlan - vid = 0, laninfo:0x10018, prio = 0, mbrmsk = 0x10018, untagmsk = 0x10018
+br0: port 1(eth1) entered blocking state
+br0: port 1(eth1) entered disabled state
+br0: port 1(eth1) entered blocking state
+br0: port 1(eth1) entered listening state
+br0: port 1(eth1) entered learning state
+SCSI subsystem initialized
+usbcore: registered new interface driver usb-storage
+usbcore: registered new interface driver uas
+tfat: loading out-of-tree module taints kernel.
+Tuxera FAT 12/16/32 driver version 3023.8.11.17 [Flags: R/W MODULE].
+Built against headers 4.19.294 #1 SMP PREEMPT Tue Aug 20 11:06:09 CST 2024 arm
+Running on kernel 4.19.294 #1 SMP PREEMPT Wed Oct 14 19:46:33 CST 2026 armv7l
+CFG80211-ERROR) wl_cfg80211_del_station : 
+WLC_SCB_DEAUTHENTICATE_FOR_REASON err -30
+Tuxera NTFS driver 3023.8.30.12 [Flags: R/W MODULE].
+tntfs info: Built against headers 4.19.294 #1 SMP PREEMPT Tue Aug 20 11:06:09 CST 2024 arm
+tntfs info: Running on kernel 4.19.294 #1 SMP PREEMPT Wed Oct 14 19:46:33 CST 2026 armv7l
+Tuxera HFS+ driver 3024.6.27
+Built against headers 4.19.294 #1 SMP PREEMPT Tue Aug 20 11:06:09 CST 2024 arm
+Running on kernel 4.19.294 #1 SMP PREEMPT Wed Oct 14 19:46:33 CST 2026 armv7l
+br0: port 1(eth1) entered forwarding state
+br0: topology change detected, propagating
+br101: port 1(eth0.v0) entered learning state
+br101: port 1(eth0.v0) entered forwarding state
+br101: topology change detected, propagating
+Assigning idx[37] for ppp0
+Crossbow TCP Pure ACK Enabled
+CFG80211-ERROR) wl_cfg80211_change_station : 
+WLC_SCB_DEAUTHORIZE error (-30)
+========== END OF REPORT ==========
